@@ -420,7 +420,7 @@ const eduPortfolioStudy: NonNullable<Project["portfolioStudy"]> = {
       heading: "Operating conditions and boundary assumptions",
       items: [
         "Nominal 5 kW heat load distributed uniformly through an equivalent stator. The discrete-mesh volumetric source is not normalized to exactly 5,000 W in every case; reported integrated heat input varies slightly by mesh.",
-        "Coolant inlet temperature: 338.15 K (65 °C). Studied mass-flow range: 0.088–0.132 kg/s; six-turn reference flow: 0.110 kg/s.",
+        "Coolant inlet temperature: 338.15 K (65 °C). Studied mass-flow range: 0.088-0.132 kg/s; six-turn reference flow: 0.110 kg/s.",
         "Thermally coupled interfaces have zero additional contact resistance. Exterior surfaces are adiabatic; ambient convection, radiation and other heat-rejection paths are excluded.",
       ],
     },
@@ -451,12 +451,12 @@ const eduPortfolioStudy: NonNullable<Project["portfolioStudy"]> = {
     {
       solver: "STAR-CCM+",
       details:
-        "Steady segregated flow and energy with SST k–ω and All y+ Wall Treatment. Velocity and pressure under-relaxation factors are 0.7 and 0.3.",
+        "Steady segregated flow and energy with SST k-ω and All y+ Wall Treatment. Velocity and pressure under-relaxation factors are 0.7 and 0.3.",
     },
     {
       solver: "ANSYS Fluent",
       details:
-        "Steady pressure-based, energy-enabled SST k–ω model with SIMPLE pressure–velocity coupling and second-order pressure and transport schemes. Fluent's named near-wall option is not recorded.",
+        "Steady pressure-based, energy-enabled SST k-ω model with SIMPLE pressure-velocity coupling and second-order pressure and transport schemes. Fluent's named near-wall option is not recorded.",
     },
   ],
   baseline: {
@@ -533,14 +533,14 @@ const eduPortfolioStudy: NonNullable<Project["portfolioStudy"]> = {
         "Six-turn reference at 30 mm pitch. The helical coolant passage connects the two end ports; heat passes from the homogenized stator through the aluminium housing to the coolant. Labels identify the three model bodies; the heat route is schematic.",
     },
     {
-      title: "Flow-rate thermal–hydraulic comparison",
+      title: "Flow-rate thermal-hydraulic comparison",
       src: "/research/edu/flow-rate-comparison.png",
       alt: "Aligned panels show maximum stator temperature and total pressure drop versus coolant mass flow, highlighting the 0.110 kilograms per second Medium baseline",
       caption:
         "Does extra flow justify its hydraulic cost? Three six-turn, 14 mm-channel cases on the Medium mesh show lower peak stator temperature with higher total pressure drop. The open marker is the 0.110 kg/s reference; focused vertical scales show differences.",
     },
     {
-      title: "Channel-turn thermal–hydraulic comparison",
+      title: "Channel-turn thermal-hydraulic comparison",
       src: "/research/edu/helix-pitch-comparison.png",
       alt: "Aligned panels compare maximum stator temperature and total pressure drop for six-turn, five-turn and seven-turn cooling channels",
       caption:
@@ -576,7 +576,7 @@ const eduPortfolioStudy: NonNullable<Project["portfolioStudy"]> = {
       title: "STAR-CCM+ Medium · coolant-wall y+",
       src: "/research/edu/Medium_Wall_Yplus.png",
       alt: "STAR-CCM+ Medium coolant-wall y+ distribution on selected displayed parts",
-      caption: "STAR-CCM+ Medium wall y+ on the displayed coolant-wall parts; legend range is approximately 0.047–2.81.",
+      caption: "STAR-CCM+ Medium wall y+ on the displayed coolant-wall parts; legend range is approximately 0.047-2.81.",
     },
   ],
   convergenceFigures: [
@@ -599,7 +599,7 @@ const eduPortfolioStudy: NonNullable<Project["portfolioStudy"]> = {
       src: "/research/edu/Medium_Residual_Convergence.png",
       alt: "STAR-CCM+ Medium residuals from iteration 2000 to 3000",
       caption:
-      "STAR-CCM+ residual histories over iterations 2000–3000.",
+      "STAR-CCM+ residual histories over iterations 2000-3000.",
     },
   ],
 };

@@ -472,3 +472,24 @@ a:focus-visible,summary:focus-visible,video:focus-visible,[tabindex]:focus-visib
 .portrait-visual { position: relative; }
 .portrait-authorisation { margin: 20px 0 0; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; line-height: 1.65; color: var(--muted); }
 .portrait-authorisation strong { display: block; margin-bottom: 4px; color: var(--ink); font-weight: 600; }
+
+
+/* Shared project opening and outcome treatment across all five case studies. */
+.project-study-header {display:grid;grid-template-columns:minmax(0,1.4fr) minmax(350px,1fr);gap:44px;align-items:start;}
+.project-study-header h1 {font-size:clamp(35px,3.6vw,50px);margin-top:16px;}
+.project-study-header .project-introduction {font-size:18px;line-height:1.8;color:var(--muted);}
+.project-ownership {margin-top:28px;}
+.project-ownership ul {padding-left:21px;color:var(--muted);font-size:16px;line-height:1.75;}
+.project-ownership li {padding-left:3px;margin-bottom:10px;}
+.project-study-facts table {width:100%;border-collapse:collapse;background:white;}
+.project-study-facts th,.project-study-facts td {border:1px solid var(--line);padding:15px;text-align:left;vertical-align:top;font-size:15px;line-height:1.7;}
+.project-study-facts th {width:31%;background:#edf3f5;font-weight:600;}
+.project-study-facts td {color:var(--muted);}
+.project-study-facts td strong {font-size:19px;color:var(--ink);}
+.project-study-facts td p {margin:8px 0 0;}
+.project-study-facts td ul {margin:0;padding-left:18px;}
+.uniform-study-preview > .contribution,.uniform-study-preview .edu-integrated > .contribution {display:none;}
+.study-outcome-bullets {padding-left:23px;margin:0;}
+.study-outcome-bullets li {padding:18px 0 18px 7px;border-top:1px solid var(--line);font-size:17px;}
+.study-outcome-bullets strong {display:block;font-weight:600;margin-bottom:6px;}
+@media(max-width:900px){.project-study-header{grid-template-columns:1fr;gap:25px}.project-study-facts{max-width:700px}.project-study-header h1{font-size:clamp(34px,7vw,48px)}}

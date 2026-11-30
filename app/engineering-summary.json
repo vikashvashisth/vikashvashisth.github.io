@@ -1,0 +1,429 @@
+{
+  "edu-cooling-jacket": {
+    "context": "Independent engineering study",
+    "application": "Liquid cooling of electric-motor stators and housings",
+    "sectors": "Automotive electrification, electric powertrains and industrial electric drives",
+    "role": "Project lead - parameterized CAD development, fluid-flow and conjugate heat-transfer modelling, assessment of coolant flow distribution, thermal performance and pressure loss, numerical verification and workflow automation.",
+    "points": [
+      [
+        "Cooling and hydraulic demand",
+        "Compared peak stator temperature, total pressure drop and hydraulic power together to assess the benefit and cost of design changes."
+      ],
+      [
+        "Fluid flow and heat transfer",
+        "Coupled coolant flow with conduction through the housing and homogenized stator to assess the thermal path."
+      ],
+      [
+        "Assessed mesh sensitivity",
+        "Compared Production, Medium and Fine meshes. Medium-to-Fine changes were 0.148 K in peak stator temperature and approximately 1.003% in total pressure drop, supporting the choice of Medium mesh for the design comparisons."
+      ],
+      [
+        "Higher coolant flow",
+        "Increasing flow from 0.110 to 0.132 kg/s lowered peak stator temperature by 2.76 K, with 34.4% greater total pressure drop and 61.3% greater hydraulic power."
+      ],
+      [
+        "Larger channel diameter",
+        "Increasing diameter from 14 to 16 mm reduced total pressure drop by 44.6%, with a 0.97 K higher peak modelled stator temperature."
+      ],
+      [
+        "Additional channel turns",
+        "Seven turns at 25.7 mm pitch lowered peak stator temperature by 1.44 K and increased total pressure drop by 16.2% relative to six turns at 30 mm pitch."
+      ],
+      [
+        "Fewer channel turns",
+        "Five turns at 36 mm pitch reduced total pressure drop by 16.4%, with a 1.91 K higher peak stator temperature. Length and cooling coverage change together."
+      ],
+      [
+        "Communicated the numerical evidence",
+        "Presented mesh sensitivity, conservation checks and cross-solver comparisons alongside the design results, making the basis for the engineering conclusions traceable."
+      ],
+      [
+        "Fluent baseline comparison",
+        "Fluent predicted a 1.71 K lower peak stator temperature and 9.77% higher total pressure drop. Separate meshes and setup qualifications prevent attribution to solver error alone."
+      ],
+      [
+        "Design recommendation",
+        "Identified candidates for different thermal and hydraulic constraints. Selection requires temperature limits, pump characteristics, wall-thickness checks and manufacturing assessment."
+      ]
+    ],
+    "tools": [
+      [
+        "Siemens Designcenter/NX",
+        "Parameterized geometry",
+        "Three-body CAD and controlled channel-diameter and pitch variants."
+      ],
+      [
+        "STAR-CCM+",
+        "Fluid flow and conjugate heat transfer",
+        "Coolant flow fields, solid and fluid temperatures, total pressure loss and design comparisons."
+      ],
+      [
+        "ANSYS Fluent",
+        "Baseline benchmarking",
+        "Separate reference model and comparison of reported thermal and hydraulic performance."
+      ],
+      [
+        "Python and PyFluent",
+        "Workflow automation",
+        "Setup checks, checkpoint recovery, report extraction and standardized exports."
+      ],
+      [
+        "Numerical and engineering assessment",
+        "Verification and design judgement",
+        "Mesh sensitivity, conservation, performance stability and conditional design recommendations."
+      ]
+    ],
+    "contribution": [
+      "Led the independent project from parameterized CAD through CFD setup, numerical assessment and design interpretation.",
+      "Modelled fluid flow and conjugate heat transfer through the coolant, aluminium housing and homogenized stator.",
+      "Assessed coolant flow fields, thermal performance, pressure loss and hydraulic demand across the studied operating and geometry changes.",
+      "Developed STAR extraction and PyFluent workflows with setup checks, restart recovery and report exports."
+    ],
+    "skills": [
+      "Parameterized geometry",
+      "fluid flow",
+      "conjugate heat transfer",
+      "thermal management",
+      "Python automation",
+      "numerical verification",
+      "engineering reporting",
+      "design assessment and technical communication"
+    ]
+  },
+  "microwave-plasma-quenching": {
+    "context": "Industrial research collaboration",
+    "partner": "NitroCapt AB",
+    "application": "Microwave plasma nitrogen fixation, reactor thermal management and product-preserving quenching.",
+    "sectors": "Plasma processing and nitrogen-fixation technology",
+    "role": "Led CFD framework development, model selection, numerical assessment, experimental comparison and engineering interpretation.",
+    "points": [
+      [
+        "Resolve three-dimensional flow",
+        "I used 3D CFD to assess the swirling reactor flow and spatially varying thermal and chemical fields."
+      ],
+      [
+        "Represent relevant unsteadiness",
+        "I used LES for the forced-quenching configuration to investigate the unsteady flow structures affecting transport."
+      ],
+      [
+        "Retain finite-rate chemistry",
+        "I assessed formation and destruction through reaction kinetics rather than assuming local chemical equilibrium everywhere."
+      ],
+      [
+        "Connect local behaviour to output",
+        "I examined spatial formation and destruction patterns alongside outlet yield to identify where product could be lost."
+      ],
+      [
+        "Understand the intrinsic baseline",
+        "I investigated the existing cooling and flow behaviour before interpreting the additional quench arrangements."
+      ],
+      [
+        "Assess jets through their flow interaction",
+        "I evaluated how quench injection reorganized the reactor flow instead of treating quenching as an imposed outlet temperature."
+      ],
+      [
+        "Consider the disturbance as well as cooling",
+        "I assessed product preservation together with the changes in transport introduced by quench flow."
+      ],
+      [
+        "Keep comparisons traceable",
+        "I interpreted gains within the specified operating conditions and identified the baseline used for each comparison."
+      ],
+      [
+        "Assess yield and energy together",
+        "I considered NO yield alongside specific energy consumption when interpreting performance."
+      ],
+      [
+        "Use available measurements",
+        "I compared predictions with available temperature and product measurements to assess physical credibility."
+      ]
+    ],
+    "tools": [
+      [
+        "ANSYS Fluent",
+        "Reacting flow and heat transfer",
+        "Three-dimensional reactor modelling and quench-configuration assessment."
+      ],
+      [
+        "LES and finite-rate chemistry",
+        "Unsteady transport and reaction kinetics",
+        "Assessment of flow organization, cooling, NO formation and decomposition."
+      ],
+      [
+        "Experimental comparison",
+        "Physical credibility",
+        "Comparison of predictions with available temperature and product measurements."
+      ],
+      [
+        "HPC",
+        "Numerical execution",
+        "Execution and assessment of computationally demanding transient simulations."
+      ],
+      [
+        "Python, PyFluent, PyAEDT and ANSYS HFSS",
+        "Separate coupling extension",
+        "Automated two-way exchange; material-transfer and returned-heating verification remain separate development work."
+      ]
+    ],
+    "contribution": [
+      "Led CFD framework development, turbulence and chemistry modelling, and numerical assessment.",
+      "Compared predictions with reactor measurements and interpreted the effects of swirl and quench injection.",
+      "Translated simulation results into design comparisons and technical findings for industrial and academic collaborators.",
+      "Developed automated HFSS-Fluent exchange as a separate multiphysics extension."
+    ],
+    "skills": [
+      "Reacting flows",
+      "heat transfer",
+      "turbulence modelling",
+      "multiphysics coupling",
+      "numerical assessment",
+      "experimental comparison",
+      "automation",
+      "engineering reporting and technical communication"
+    ]
+  },
+  "bubble-breakup-les-vof": {
+    "context": "Research and experimental collaboration",
+    "application": "Turbulent bubble and droplet breakup",
+    "sectors": "Mixing, dispersion and multiphase process equipment",
+    "role": "CFD lead - LES-VOF methodology, interface resolution, HPC simulations, experimental comparison and interpretation of breakup mechanisms.",
+    "points": [
+      [
+        "Interface-resolving simulation",
+        "Used transient LES-VOF to examine deformation, necking and fragmentation rather than prescribing a breakup event."
+      ],
+      [
+        "Turbulent forcing",
+        "Used LES with Dynamic Smagorinsky-Lilly treatment to investigate turbulent structures interacting with the interface."
+      ],
+      [
+        "Local interface resolution",
+        "Used adaptive refinement, with local resolution down to the reported initial diameter divided by 100, to follow necks and fragments."
+      ],
+      [
+        "LES resolution evidence",
+        "Reported approximately 94% resolved turbulent kinetic energy for the published air-water case. This is case-specific evidence."
+      ],
+      [
+        "Experimental comparison",
+        "Compared deformation and breakup sequences with high-speed experiments, distinguishing resolved small features from those below imaging resolution."
+      ],
+      [
+        "Internal redistribution",
+        "Examined internal velocity, pressure and stress fields to interpret acceleration preceding neck collapse."
+      ],
+      [
+        "Fluid-property effects",
+        "Compared bubble and droplet systems to assess how density and viscosity ratios affect deformation and fragmentation."
+      ],
+      [
+        "Multiple fragments",
+        "Examined threads, satellite fragments and daughter sizes without imposing a binary-breakup interpretation."
+      ],
+      [
+        "Evidence status",
+        "Distinguished the published bubble study from conference and exploratory droplet work, retaining the octane material and animations."
+      ],
+      [
+        "Engineering implication",
+        "Used resolved mechanisms as evidence relevant to population-balance models; individual events do not establish a universal breakup kernel."
+      ]
+    ],
+    "tools": [
+      [
+        "ANSYS Fluent",
+        "Transient multiphase CFD",
+        "LES-VOF bubble and droplet simulations."
+      ],
+      [
+        "LES and adaptive refinement",
+        "Resolution strategy",
+        "Turbulence-interface interaction and locally resolved neck dynamics."
+      ],
+      [
+        "HPC",
+        "Computational execution",
+        "Planning and running demanding transient simulations."
+      ],
+      [
+        "High-speed experimental comparison",
+        "Physical assessment",
+        "Observed deformation and breakup behaviour."
+      ],
+      [
+        "Field and event analysis",
+        "Engineering interpretation",
+        "Internal flow, stress and fragment formation."
+      ]
+    ],
+    "contribution": [
+      "Developed the transient LES-VOF methodology and interface-resolution strategy.",
+      "Planned and executed the HPC simulations for the documented bubble and droplet studies.",
+      "Compared observable deformation and breakup with high-speed experimental evidence.",
+      "Interpreted internal flow, stress and fragmentation while distinguishing published, conference and exploratory results."
+    ]
+  },
+  "shear-thinning-rivulet": {
+    "context": "IIT Guwahati industrial research collaboration",
+    "partner": "Reckitt Benckiser",
+    "application": "Gravity-driven spreading of formulated shear-thinning liquids",
+    "sectors": "Formulated-product processing, cleaning and film-flow applications",
+    "role": "CFD lead - transient free-surface modelling, measured-rheology implementation, numerical assessment and comparison with experimental spreading data.",
+    "points": [
+      [
+        "Free-surface representation",
+        "Used a three-dimensional VOF model to examine spreading and rivulet formation on an inclined surface."
+      ],
+      [
+        "Measured rheology",
+        "Implemented a Cross-type model fitted to measured shear-thinning behaviour instead of assigning one constant viscosity."
+      ],
+      [
+        "Gravity and inclination",
+        "Represented gravity and plate inclination to assess propagation and the wetted footprint."
+      ],
+      [
+        "Interfacial effects",
+        "Included surface tension and contact-line behaviour when interpreting spreading and fingering."
+      ],
+      [
+        "Numerical resolution",
+        "Assessed mesh resolution as part of the methodology before interpreting predicted morphology."
+      ],
+      [
+        "Quantitative comparison",
+        "Compared wetted area and propagation length alongside the observed flow shape."
+      ],
+      [
+        "Disagreement retained",
+        "Displayed area predictions exceed measurements, while propagation-length agreement varies. The comparison identifies where further assessment is needed."
+      ],
+      [
+        "Formulation effects",
+        "Compared formulation-dependent footprints and fingering under comparable conditions."
+      ],
+      [
+        "Inclination effects",
+        "Investigated how inclination changes spreading, instability and wetting in the studied configurations."
+      ],
+      [
+        "Application limits",
+        "Transfer to a production application requires its actual rheology, surface condition and operating range."
+      ]
+    ],
+    "tools": [
+      [
+        "ANSYS Fluent",
+        "Free-surface CFD",
+        "Transient three-dimensional VOF modelling."
+      ],
+      [
+        "Cross-type rheology",
+        "Non-Newtonian modelling",
+        "Implementation of measured shear-thinning properties."
+      ],
+      [
+        "Gravity and interfacial modelling",
+        "Physical modelling",
+        "Inclination, surface tension and contact-line behaviour."
+      ],
+      [
+        "Mesh assessment",
+        "Numerical verification",
+        "Resolution checks before interpreting morphology."
+      ],
+      [
+        "Experimental comparison",
+        "Process assessment",
+        "Wetted area, propagation length and flow patterns."
+      ]
+    ],
+    "contribution": [
+      "Developed the transient three-dimensional free-surface CFD model.",
+      "Implemented measured shear-thinning rheology and assessed inclined-plane spreading.",
+      "Performed numerical assessment and compared wetted area, propagation length and morphology with experiments.",
+      "Contributed CFD findings to the IIT Guwahati-Reckitt Benckiser collaboration."
+    ]
+  },
+  "rotor-stator-mixer": {
+    "context": "Doctoral CFD research and subsequent collaborative studies",
+    "application": "High-shear mixing, blending and dispersion",
+    "sectors": "Process equipment and formulated-product manufacturing",
+    "role": "CFD lead across the documented rotor-stator studies - rotating-flow modelling, geometry assessment, turbulence and mixing analysis, power benchmarking and design interpretation.",
+    "points": [
+      [
+        "Fidelity matched to the question",
+        "Used sliding-mesh LES for rotating turbulent structures and engineering RANS for suitable bulk-flow comparisons."
+      ],
+      [
+        "Rotor-stator interaction",
+        "Represented relative rotor motion and examined blade-passing fluctuations."
+      ],
+      [
+        "Geometry assessment",
+        "Compared stator opening shapes, sizes and distributions, including inclined-jet concepts, through their effects on jets and recirculation."
+      ],
+      [
+        "Local and bulk performance",
+        "Interpreted high-shear regions together with vessel circulation and tracer transport."
+      ],
+      [
+        "Power benchmarking",
+        "Compared power-number predictions with available benchmarks; the retained project record reports deviations within approximately 10%."
+      ],
+      [
+        "Mixing measures",
+        "Examined tracer histories, residence-time behaviour and mixing time alongside velocity and turbulence fields."
+      ],
+      [
+        "Rheology effects",
+        "Compared Newtonian and non-Newtonian fluids to assess viscosity effects on pumping and circulation."
+      ],
+      [
+        "Equal-power comparison",
+        "In the collaborative blending study, compared heads at equal power input per unit volume rather than rotor speed alone."
+      ],
+      [
+        "Scale-up qualification",
+        "Similar blending at equal power in the tested heads does not guarantee adequate bulk circulation at another scale; supplementary agitation may require assessment."
+      ],
+      [
+        "Separate work packages",
+        "Kept rotor-stator and ultrasonication experiments distinct from CFD evidence, assessing particle-size outcomes alongside power demand."
+      ]
+    ],
+    "tools": [
+      [
+        "ANSYS Fluent",
+        "Rotating-flow CFD",
+        "Sliding-mesh LES and engineering RANS studies."
+      ],
+      [
+        "LES and RANS",
+        "Turbulence assessment",
+        "Fidelity selected for the relevant flow or mixing question."
+      ],
+      [
+        "Tracer and residence-time analysis",
+        "Mixing assessment",
+        "Transport histories and mixing behaviour."
+      ],
+      [
+        "Power-number benchmarking",
+        "Numerical and physical assessment",
+        "Comparison with available reference data."
+      ],
+      [
+        "Supporting experimental methods",
+        "Dispersion assessment",
+        "Particle size, rheology and power measurements."
+      ]
+    ],
+    "contribution": [
+      "Led CFD methodology and analysis across the documented rotor-stator studies.",
+      "Assessed stator geometries, rotating flow, turbulent structures and vessel circulation.",
+      "Compared power demand, tracer transport, residence-time behaviour and mixing measures.",
+      "Connected CFD evidence with design interpretation while keeping the supporting rotor-stator and ultrasonication experiments distinct."
+    ]
+  }
+}
