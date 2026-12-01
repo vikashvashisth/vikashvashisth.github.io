@@ -161,7 +161,7 @@ export async function generateMetadata({params}:{params:Promise<{slug:string}>})
 export default async function ProjectPage({params}:{params:Promise<{slug:string}>}){
   const {slug}=await params; const project=projects.find((p)=>p.slug===slug); if(!project) notFound();
   const current=projects.findIndex(p=>p.slug===slug); const next=projects[(current+1)%projects.length];
-  return <main className="case-page uniform-study-preview"><header className="case-nav"><a className="wordmark" href="/">VV<span>.</span></a><nav aria-label="Project navigation"><a href="/#projects">All projects</a><a href="/Vikash_Vashisth_CV.pdf?v=20261019-cv">Industry CV</a><a href="mailto:vikasche.engg@gmail.com">Contact</a></nav></header>
+  return <main className="case-page uniform-study-preview"><header className="case-nav"><a className="wordmark" href="/">VV<span>.</span></a><nav aria-label="Project navigation"><a href="/#projects">All projects</a><a href="/Vikash_Vashisth_CV.pdf?v=20261201-cv">Industry CV</a><a href="mailto:vikasche.engg@gmail.com">Contact</a></nav></header>
     <ProjectStudyHeader slug={slug} title={project.title} introduction={project.portfolioStudy ? project.summary : project.introduction ?? project.summary} discipline={project.discipline}/>
     {!project.portfolioStudy && <nav className="case-section-nav section-shell" aria-label="Case study sections"><a href="#case-outcomes">Engineering outcomes</a><a href="#case-evidence">Figures and evidence</a>{project.coupling && <a href="#coupling">Electromagnetic-CFD coupling</a>}<a href="#case-record">Publications</a></nav>}
     {project.portfolioStudy ? <PortfolioStudy study={project.portfolioStudy}/> : <>

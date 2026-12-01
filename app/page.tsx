@@ -45,7 +45,7 @@ export default function Home() {
           <p className="hero-detail">I use CFD to investigate performance limitations and evaluate design improvements, combining fluid mechanics, heat transfer and multiphysics analysis. My engineering assessments draw on physical interpretation, numerical verification and experimental evidence.</p>
           <div className="hero-actions">
             <a className="button primary" href="#projects">Explore selected work <span aria-hidden="true">↗</span></a>
-            <a className="button secondary" href="/Vikash_Vashisth_CV.pdf?v=20261019-cv" download="Vikash_Vashisth_CV.pdf">Download industry CV <span aria-hidden="true">↓</span></a>
+            <a className="button secondary" href="/Vikash_Vashisth_CV.pdf?v=20261201-cv" download="Vikash_Vashisth_CV.pdf">Download industry CV <span aria-hidden="true">↓</span></a>
           </div>
           <div className="hero-proof" aria-label="Experience and CFD workflow">
             <div><strong>9+</strong><span>years in CFD & multiphysics</span></div>
